@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-09T08:34:54Z",
+    "fetched_at": "2026-12-10T01:57:22Z",
     "station_count": 18,
     "imd_source": "India Meteorological Department",
     "ksdma_source": "Kerala State Disaster Management Authority",
@@ -8,7 +8,7 @@
     "alert_paragraphs": [
       "Kerala State Disaster Management Authority",
       "സംസ്ഥാനത്ത് പൊതുവെ ചൂട് വർധിച്ചു വരുന്ന സാഹചര്യത്തിൽ പൊതുജനങ്ങൾക്കായി സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി പുറപ്പെടുവിക്കുന്ന ജാഗ്രത നിർദേശങ്ങൾ.",
-      "കേരളത്തിൽ ഒറ്റപ്പെട്ടയിടങ്ങളിൽ ഇന്ന് (08/12/2026) മുതൽ 10/12/2026 വരെ താപനില സാധാരണയെക്കാൾ 2 to 3˚C വരെ കൂടുതൽ ഉയരാൻ സാധ്യതയെന്ന് കേന്ദ്ര കാലാവസ്ഥ വകുപ്പ് അറിയിക്കുന്നു.",
+      "കേരളത്തിൽ ഒറ്റപ്പെട്ടയിടങ്ങളിൽ ഇന്ന് (09/12/2026) മുതൽ 11/12/2026 വരെ താപനില സാധാരണയെക്കാൾ 2 to 3˚C വരെ കൂടുതൽ ഉയരാൻ സാധ്യതയെന്ന് കേന്ദ്ര കാലാവസ്ഥ വകുപ്പ് അറിയിക്കുന്നു.",
       "ഉയർന്ന ചൂട് സൂര്യാഘാതം, സൂര്യാതപം, നിർജലീകരണം തുടങ്ങി നിരവധി ഗുരുതരമായ ആരോഗ്യപ്രശ്നങ്ങൾക്ക് കാരണമാകും. ആയതിനാൽ പൊതുജനങ്ങൾ താഴെ പറയുന്ന നിർദേശങ്ങൾ പാലിക്കേണ്ടതാണ്.",
       "* പകൽ 11 am മുതല്‍ 3 pm വരെയുള്ള സമയത്ത് നേരിട്ട് ശരീരത്തിൽ കൂടുതൽ സമയം തുടർച്ചയായി സൂര്യപ്രകാശം ഏൽക്കുന്നത് ഒഴിവാക്കുക.",
       "* ദാഹമില്ലെങ്കിലും വെള്ളം കുടിക്കുന്നത് തുടരുക. പരമാവധി ശുദ്ധജലം കുടിക്കുക."
@@ -19,7 +19,7 @@
       "ml": "സാധാരണ നില",
       "en": "Normal"
     },
-    "issued_time": "ും തീയതിയും 12.00 PM; 08/12/2026",
+    "issued_time": "ും തീയതിയും 12.00 PM; 09/12/2026",
     "max_map": "https://sdma.kerala.gov.in/wp-content/uploads/2026/05/T-MAX-19.jpeg",
     "min_map": "https://sdma.kerala.gov.in/wp-content/uploads/2026/02/T-MIN-8.jpeg",
     "humid_map": null
@@ -583,7 +583,7 @@
       "rainfall": "NIL",
       "humidity": null,
       "fc_max": 30.0,
-      "fc_min": 21.0,
+      "fc_min": 20.0,
       "fc_dep": null,
       "fc_weather": "Partly cloudy sky",
       "day2_max": 30.0,
@@ -596,13 +596,13 @@
       "day4_min": 20.0,
       "day4_weather": "Partly cloudy sky",
       "day5_max": 31.0,
-      "day5_min": 21.0,
+      "day5_min": 20.0,
       "day5_weather": "Partly cloudy sky",
-      "day6_max": 31.0,
-      "day6_min": 21.0,
+      "day6_max": 30.0,
+      "day6_min": 20.0,
       "day6_weather": "Partly cloudy sky",
-      "day7_max": 31.0,
-      "day7_min": 21.0,
+      "day7_max": 30.0,
+      "day7_min": 20.0,
       "day7_weather": "Partly cloudy sky",
       "sunrise": "06:33",
       "sunset": "18:04",
